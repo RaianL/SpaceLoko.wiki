@@ -1,2 +1,1 @@
-Nombre: Roberto Mendoza
-Apto para todo publico interesado en juegos espaciales.
+Este juego esta destinado a cualquier persona que desee divertirse o distraerse un rato, tanto para amantes del espacio como para usuarios promedio. Los unicos requisitos para acceder al mismo consisten en poseer una computadora y una conexion a internet. Este juego es apto para todo publico, por lo que puede ser disfrutado por gente de todas las edades. Generalmente las personas que utilizan este tipo de aplicaicones tienen entre los 10 y 30 años, ya que los mas jovenes son los que mas suelen jugar videojugos.
