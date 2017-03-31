@@ -4,8 +4,13 @@ Otras soluciones similares en el mercado son: Kerbal Space program. Un simulador
 Otro juego relacionado al tema es Astroneer, un juego en tercera persona donde exploras planetas y armas tu base en ellos cumpliendo diferentes tareas. la principal diferencia entre nusstro juego y este es que en este se maneja a la persona y la mayor parte del juego transcurre en tierra firme, mientras que en el nuestro no es posible bajar de la nave
 
 KSP: 
--Armás tu propia nave
--Especificás nafta y propulsión
--Control completo y extenso sobre la nave
--Aterrizajes
--Objetivo:
+- Armás tu propia nave
+- Especificás nafta y propulsión
+- Control completo y extenso sobre la nave
+- Aterrizajes
+
+Astroneer:
+- Es centrado en el personaje
+- Aterrizajes en planetas
+- Multijugador
+- Centrado en armar una base espacial
