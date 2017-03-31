@@ -1,7 +1,7 @@
 Clientela potencial: Cualquier persona interesada en juegos espaciales o el espacio en sí, la experiencia va a tener cierto grado de complejidad, así que usuarios que no estén acostumbrados a juegos no tendrían la mejor experiencia.
 Las funcionalidad principal del juego seria la exploracion espacial, con tareas, misiones, funcionalidades y objetivos secundarios .
 Otras soluciones similares en el mercado son: Kerbal Space program. Un simulador de Programa espacial que cuenta con el armado de un cohete y el manejo del mismo. La idea del juego es explorar el sistema solar "Kerbol".
-Otro juego relacionado al tema es Astroneer, un juego en tercera persona donde exploras planetas y armas tu base en ellos cumpliendo diferentes tareas. la principal diferencia entre nuestro juego y este es que en este se maneja a la persona y la mayor parte del juego transcurre en tierra firme, mientras que en el nuestro no es posible bajar de la nave
+Otro juego relacionado al tema es Astroneer, un juego en tercera persona donde exploras planetas y armas tu base en ellos cumpliendo diferentes tareas.
 
 KSP: 
 - Sistema gravitatorio realista (atracción hacia planetas, órbitas, etc.).
@@ -27,4 +27,10 @@ Astroneer:
 - Aterrizajes en planetas
 - Multijugador
 - Centrado en armar una base espacial
-- La superficie de los planetas es generada procedimentalmente.
+- La superficie de los planetas es generada procuderalmente.
+
+
+Basado en las características vistas anteriormente, consideramos que las características principales serian: 
+- Un sistema gravitatorio realista
+- Un universo generado procuderalmente o aleatoriamente que sea a una pequeña escala (menor que la de KSP).
+- Combustible y electricidad.
