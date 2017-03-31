@@ -1,3 +1,2 @@
-Welcome to the SpaceLoko wiki!
-El jueguito va a ser en 3d, Unity. 
-Situado en el espacio, en una nave espacial, vista en tercera persona, camara dinamica, caja de arena, con multiples actividades.
+⁠⁠⁠El objetivo del juego es principalmente entretener a los usuarios que utilicen esta aplicacion. Ademas, nos gustaria que este juego impulse a mas gente a interesarse por el espacio y por todo lo que este contiene. Nuestro objetivo como grupo es hacer llegar este juego a la mayor cantidad de gente posible para que se entretengan, diviertan y, si es posible, generarles interes o simple curiosidad respecto a naves espaciales o sobre mismo espacio exterior.
+Esperamos en un futuro poder seguir desarrollando nuevo contenido al juego, como nuevas funcionalidades a la nave espacial, nuevas misiones y demas.
